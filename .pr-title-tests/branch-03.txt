@@ -1,0 +1,3 @@
+Temporary fixture for duplicate pull request title testing.
+Branch: same-pr-title-test-03
+This file is test-only and is not intended to be merged.
